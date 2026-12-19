@@ -34,3 +34,4 @@ jobs:
           name: Hypex-Launcher-Windows
           path: release/**
           if-no-files-found: error
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
