@@ -1,5 +1,6 @@
 import { app, BrowserWindow, ipcMain, safeStorage, shell, dialog } from 'electron';
-import { autoUpdater } from 'electron-updater';
+import electronUpdater from 'electron-updater';
+const { autoUpdater } = electronUpdater;
 import { Launcher, MicrosoftAuth } from 'eml-lib';
 import fs from 'node:fs/promises';
 import path from 'node:path';
